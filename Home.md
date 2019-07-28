@@ -18,7 +18,7 @@ Welcome to the Deployment Tool GUI wiki!
 ### Deployment List
 ![](https://raw.githubusercontent.com/wiki/cpswarm/deployment-tool-ui/figures/deployment-management.jpg)
 ### Add Deployment
-![](https://raw.githubusercontent.com/wiki/cpswarm/deployment-tool-ui/figures/deployment-config.png)
+![](https://raw.githubusercontent.com/wiki/cpswarm/deployment-tool-ui/figures/deployment-config.jpg)
 ### Progress Tree
 ![](https://raw.githubusercontent.com/wiki/cpswarm/deployment-tool-ui/figures/deployment-progress.jpg)
 ### View Deployment Config
