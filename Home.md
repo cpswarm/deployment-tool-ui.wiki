@@ -1,5 +1,7 @@
 Welcome to the Deployment Tool GUI wiki!
 
+The documentation of the Deployment Tool is available [here](https://github.com/cpswarm/deployment-tool/wiki)
+
 # Screenshots
 ## Device Management
 ### Device List
